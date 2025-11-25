@@ -1,0 +1,567 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.2.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 192 100.5" style="enable-background:new 0 0 192 100.5;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#2D2D49;}
+	.st1{fill:#1E1E1E;}
+	.st2{fill:#E4D0C1;}
+	.st3{fill:#EFDAC5;}
+	.st4{clip-path:url(#SVGID_2_);}
+	.st5{fill:#FF333D;}
+	.st6{clip-path:url(#SVGID_4_);}
+	.st7{fill:#F9305B;}
+	.st8{fill:#B2B9D3;}
+	.st9{fill:#FFFFFF;}
+	.st10{fill:#282625;}
+	.st11{fill:#0A0A0A;}
+	.st12{fill:#181819;}
+	.st13{opacity:0.7972;fill:#0B0A0A;}
+	.st14{clip-path:url(#SVGID_6_);}
+	.st15{clip-path:url(#SVGID_8_);}
+	.st16{clip-path:url(#SVGID_6_);fill:#FD2F3E;}
+	.st17{clip-path:url(#SVGID_6_);fill:none;stroke:#EFDAC5;stroke-width:0.2;stroke-miterlimit:10;}
+	.st18{fill:none;stroke:#EFDAC5;stroke-width:0.2;stroke-miterlimit:10;}
+	.st19{clip-path:url(#SVGID_10_);}
+	.st20{clip-path:url(#SVGID_12_);fill:#1C1C1C;}
+	.st21{clip-path:url(#SVGID_14_);}
+	.st22{clip-path:url(#SVGID_16_);}
+	.st23{fill:url(#SVGID_17_);}
+	.st24{fill:url(#SVGID_18_);}
+	.st25{clip-path:url(#SVGID_20_);}
+	.st26{fill:url(#SVGID_21_);}
+	.st27{fill:url(#SVGID_22_);}
+	.st28{fill:url(#SVGID_23_);}
+	.st29{fill:none;stroke:#EFDAC5;stroke-width:0.4;stroke-miterlimit:10;}
+	.st30{clip-path:url(#SVGID_14_);fill:none;stroke:#EFDAC5;stroke-width:0.4;stroke-miterlimit:10;}
+	.st31{clip-path:url(#SVGID_25_);fill:#1C1C1C;}
+	.st32{clip-path:url(#SVGID_25_);}
+	.st33{clip-path:url(#SVGID_27_);}
+	.st34{fill:none;stroke:#FF333D;stroke-width:0.3;stroke-miterlimit:10;}
+	.st35{fill:none;stroke:#EFDAC5;stroke-width:0.3;stroke-miterlimit:10;}
+	.st36{clip-path:url(#SVGID_29_);}
+	.st37{clip-path:url(#SVGID_31_);fill:#1C1C1C;}
+	.st38{clip-path:url(#SVGID_31_);}
+	.st39{clip-path:url(#SVGID_33_);fill:url(#SVGID_34_);}
+	.st40{clip-path:url(#SVGID_33_);fill:url(#SVGID_35_);}
+	.st41{opacity:0.9677;clip-path:url(#SVGID_33_);fill:#0E0E0E;}
+	.st42{clip-path:url(#SVGID_33_);}
+	.st43{clip-path:url(#SVGID_33_);fill:none;stroke:#EFDAC5;stroke-width:0.16;stroke-miterlimit:10;}
+	.st44{fill:none;stroke:#EFDAC5;stroke-width:0.16;stroke-miterlimit:10;}
+	.st45{clip-path:url(#SVGID_37_);}
+	.st46{fill:none;stroke:#F92442;stroke-width:0.4;stroke-miterlimit:10;}
+	.st47{clip-path:url(#SVGID_41_);}
+	.st48{clip-path:url(#SVGID_41_);fill:none;stroke:#FC2C3F;stroke-width:0.3;stroke-miterlimit:10;}
+	.st49{clip-path:url(#SVGID_47_);}
+	.st50{fill:none;stroke:#FF1D1D;stroke-width:0.2;stroke-miterlimit:10;}
+	.st51{fill:none;stroke:#EDDABC;stroke-width:0.2;stroke-miterlimit:10;}
+	.st52{clip-path:url(#SVGID_47_);fill:none;stroke:#EDDABC;stroke-width:0.2;stroke-miterlimit:10;}
+	.st53{clip-path:url(#SVGID_51_);fill:#1C1C1C;}
+	.st54{clip-path:url(#SVGID_51_);}
+	.st55{clip-path:url(#SVGID_53_);}
+	.st56{fill:none;stroke:#EFDAC5;stroke-width:0.5;stroke-miterlimit:10;}
+	.st57{clip-path:url(#SVGID_56_);}
+	.st58{clip-path:url(#SVGID_58_);fill:#141313;}
+	.st59{clip-path:url(#SVGID_58_);}
+	.st60{clip-path:url(#SVGID_60_);}
+	.st61{fill:none;stroke:#E4D0C1;stroke-width:0.4;stroke-miterlimit:10;}
+	.st62{clip-path:url(#SVGID_58_);fill:url(#SVGID_61_);}
+	.st63{clip-path:url(#SVGID_58_);fill:url(#SVGID_62_);}
+	.st64{fill:#1C1C1C;}
+	.st65{fill:#1D1C1C;}
+	.st66{fill:#1E1C1C;}
+	.st67{fill:#1F1C1C;}
+	.st68{fill:#201C1D;}
+	.st69{fill:#211C1D;}
+	.st70{fill:#211D1D;}
+	.st71{fill:#221D1D;}
+	.st72{fill:#231D1D;}
+	.st73{fill:#241D1D;}
+	.st74{fill:#251D1D;}
+	.st75{fill:#261D1D;}
+	.st76{fill:#271D1E;}
+	.st77{fill:#281D1E;}
+	.st78{fill:#291D1E;}
+	.st79{fill:#2A1D1E;}
+	.st80{fill:#2B1E1E;}
+	.st81{fill:#2C1E1E;}
+	.st82{fill:#2D1E1E;}
+	.st83{fill:#2D1E1F;}
+	.st84{fill:#2E1E1F;}
+	.st85{fill:#2F1E1F;}
+	.st86{fill:#301E1F;}
+	.st87{fill:#311E1F;}
+	.st88{fill:#321E1F;}
+	.st89{fill:#331E1F;}
+	.st90{fill:#341E20;}
+	.st91{fill:#351F20;}
+	.st92{fill:#361F20;}
+	.st93{fill:#371F20;}
+	.st94{fill:#381F20;}
+	.st95{fill:#391F20;}
+	.st96{fill:#3A1F20;}
+	.st97{fill:#3B1F20;}
+	.st98{fill:#3C1F21;}
+	.st99{fill:#3D1F21;}
+	.st100{fill:#3E1F21;}
+	.st101{fill:#3F2021;}
+	.st102{fill:#402021;}
+	.st103{fill:#412021;}
+	.st104{fill:#422021;}
+	.st105{fill:#422022;}
+	.st106{fill:#432022;}
+	.st107{fill:#442022;}
+	.st108{fill:#452022;}
+	.st109{fill:#462022;}
+	.st110{fill:#472022;}
+	.st111{fill:#482022;}
+	.st112{fill:#482122;}
+	.st113{fill:#492123;}
+	.st114{fill:#4A2123;}
+	.st115{fill:#4B2123;}
+	.st116{fill:#4C2123;}
+	.st117{fill:#4D2123;}
+	.st118{fill:#4E2123;}
+	.st119{fill:#4F2123;}
+	.st120{fill:#502124;}
+	.st121{fill:#512124;}
+	.st122{fill:#522124;}
+	.st123{fill:#522224;}
+	.st124{fill:#532224;}
+	.st125{fill:#542224;}
+	.st126{fill:#552224;}
+	.st127{fill:#562224;}
+	.st128{fill:#572225;}
+	.st129{fill:#582225;}
+	.st130{fill:#592225;}
+	.st131{fill:#5A2225;}
+	.st132{fill:#5B2225;}
+	.st133{fill:#5C2225;}
+	.st134{fill:#5D2325;}
+	.st135{fill:#5E2326;}
+	.st136{fill:#5F2326;}
+	.st137{fill:#602326;}
+	.st138{fill:#612326;}
+	.st139{fill:#622326;}
+	.st140{fill:#632326;}
+	.st141{fill:#642326;}
+	.st142{fill:#642327;}
+	.st143{fill:#652327;}
+	.st144{fill:#662327;}
+	.st145{fill:#672427;}
+	.st146{fill:#682427;}
+	.st147{fill:#692427;}
+	.st148{fill:#6A2427;}
+	.st149{fill:#6B2428;}
+	.st150{fill:#6C2428;}
+	.st151{fill:#6D2428;}
+	.st152{fill:#6E2428;}
+	.st153{fill:#6F2428;}
+	.st154{fill:#702428;}
+	.st155{fill:#702528;}
+	.st156{fill:#712528;}
+	.st157{fill:#722528;}
+	.st158{fill:#732529;}
+	.st159{fill:#742529;}
+	.st160{fill:#752529;}
+	.st161{fill:#762529;}
+	.st162{fill:#772529;}
+	.st163{fill:#782529;}
+	.st164{fill:#792529;}
+	.st165{fill:#7A252A;}
+	.st166{fill:#7A262A;}
+	.st167{fill:#7B262A;}
+	.st168{fill:#7C262A;}
+	.st169{fill:#7D262A;}
+	.st170{fill:#7E262A;}
+	.st171{fill:#7F262A;}
+	.st172{fill:#80262A;}
+	.st173{fill:#80262B;}
+	.st174{fill:#81262B;}
+	.st175{fill:#82262B;}
+	.st176{fill:#83262B;}
+	.st177{fill:#84272B;}
+	.st178{fill:#85272B;}
+	.st179{fill:#86272B;}
+	.st180{fill:#87272C;}
+	.st181{fill:#88272C;}
+	.st182{fill:#89272C;}
+	.st183{fill:#8A272C;}
+	.st184{fill:#8B272C;}
+	.st185{fill:#8C272C;}
+	.st186{fill:#8D272C;}
+	.st187{fill:#8E282D;}
+	.st188{fill:#8F282D;}
+	.st189{fill:#90282D;}
+	.st190{fill:#91282D;}
+	.st191{fill:#92282D;}
+	.st192{fill:#93282D;}
+	.st193{fill:#94282D;}
+	.st194{fill:#95282E;}
+	.st195{fill:#96282E;}
+	.st196{fill:#97282E;}
+	.st197{fill:#98292E;}
+	.st198{fill:#99292E;}
+	.st199{fill:#9A292E;}
+	.st200{fill:#9B292E;}
+	.st201{fill:#9B292F;}
+	.st202{fill:#9C292F;}
+	.st203{fill:#9D292F;}
+	.st204{fill:#9E292F;}
+	.st205{fill:#9F292F;}
+	.st206{fill:#A0292F;}
+	.st207{fill:#A1292F;}
+	.st208{fill:#A12A2F;}
+	.st209{fill:#A22A30;}
+	.st210{fill:#A32A30;}
+	.st211{fill:#A42A30;}
+	.st212{fill:#A52A30;}
+	.st213{fill:#A62A30;}
+	.st214{fill:#A72A30;}
+	.st215{fill:#A82A30;}
+	.st216{fill:#A92A31;}
+	.st217{fill:#AA2A31;}
+	.st218{fill:#AB2A31;}
+	.st219{fill:#AB2B31;}
+	.st220{fill:#AC2B31;}
+	.st221{fill:#AD2B31;}
+	.st222{fill:#AE2B31;}
+	.st223{fill:#AF2B31;}
+	.st224{fill:#B02B31;}
+	.st225{fill:#B12B32;}
+	.st226{fill:#B22B32;}
+	.st227{fill:#B32B32;}
+	.st228{fill:#B42B32;}
+	.st229{fill:#B52C32;}
+	.st230{fill:#B62C32;}
+	.st231{fill:#B72C32;}
+	.st232{fill:#B72C33;}
+	.st233{fill:#B82C33;}
+	.st234{fill:#B92C33;}
+	.st235{fill:#BA2C33;}
+	.st236{fill:#BB2C33;}
+	.st237{fill:#BC2C33;}
+	.st238{fill:#BD2C33;}
+	.st239{fill:#BE2C34;}
+	.st240{fill:#BF2D34;}
+	.st241{fill:#C02D34;}
+	.st242{fill:#C12D34;}
+	.st243{fill:#C22D34;}
+	.st244{fill:#C32D34;}
+	.st245{fill:#C42D34;}
+	.st246{fill:#C52D35;}
+	.st247{fill:#C62D35;}
+	.st248{fill:#C72D35;}
+	.st249{fill:#C82D35;}
+	.st250{fill:#C92D35;}
+	.st251{fill:#C92E35;}
+	.st252{fill:#CA2E35;}
+	.st253{fill:#CB2E35;}
+	.st254{fill:#CC2E36;}
+	.st255{fill:#CD2E36;}
+	.st256{fill:#CE2E36;}
+	.st257{fill:#CF2E36;}
+	.st258{fill:#D02E36;}
+	.st259{fill:#D12E36;}
+	.st260{fill:#D22E36;}
+	.st261{fill:#D32E37;}
+	.st262{fill:#D32F37;}
+	.st263{fill:#D42F37;}
+	.st264{fill:#D52F37;}
+	.st265{fill:#D62F37;}
+	.st266{fill:#D72F37;}
+	.st267{fill:#D82F37;}
+	.st268{fill:#D92F37;}
+	.st269{fill:#D92F38;}
+	.st270{fill:#DA2F38;}
+	.st271{fill:#DB2F38;}
+	.st272{fill:#DC2F38;}
+	.st273{fill:#DD3038;}
+	.st274{fill:#DE3038;}
+	.st275{fill:#DF3038;}
+	.st276{fill:#E03039;}
+	.st277{fill:#E13039;}
+	.st278{fill:#E23039;}
+	.st279{fill:#E33039;}
+	.st280{fill:#E43039;}
+	.st281{fill:#E53039;}
+	.st282{fill:#E63039;}
+	.st283{fill:#E73139;}
+	.st284{fill:#E8313A;}
+	.st285{fill:#E9313A;}
+	.st286{fill:#EA313A;}
+	.st287{fill:#EB313A;}
+	.st288{fill:#EC313A;}
+	.st289{fill:#ED313A;}
+	.st290{fill:#EE313A;}
+	.st291{fill:#EE313B;}
+	.st292{fill:#EF313B;}
+	.st293{fill:#F0313B;}
+	.st294{fill:#F1323B;}
+	.st295{fill:#F2323B;}
+	.st296{fill:#F3323B;}
+	.st297{fill:#F4323B;}
+	.st298{fill:#F5323C;}
+	.st299{fill:#F6323C;}
+	.st300{fill:#F7323C;}
+	.st301{fill:#F8323C;}
+	.st302{fill:#F9323C;}
+	.st303{fill:#FA323C;}
+	.st304{fill:#FA333C;}
+	.st305{fill:#FB333C;}
+	.st306{fill:#FC333D;}
+	.st307{fill:#FD333D;}
+	.st308{fill:#FE333D;}
+	.st309{clip-path:url(#SVGID_64_);fill:url(#SVGID_65_);}
+	.st310{clip-path:url(#SVGID_67_);fill:#191919;}
+	.st311{clip-path:url(#SVGID_67_);}
+	.st312{clip-path:url(#SVGID_69_);}
+	.st313{clip-path:url(#SVGID_71_);}
+	.st314{clip-path:url(#SVGID_73_);}
+	.st315{fill:url(#SVGID_76_);stroke:url(#SVGID_77_);stroke-width:0.1;stroke-miterlimit:10;}
+	.st316{fill:url(#SVGID_78_);stroke:url(#SVGID_79_);stroke-width:0.1;stroke-miterlimit:10;}
+	.st317{clip-path:url(#SVGID_81_);fill:url(#SVGID_82_);}
+	.st318{clip-path:url(#SVGID_81_);fill:url(#SVGID_83_);}
+	.st319{fill:none;stroke:#E41B51;stroke-width:0.4;stroke-miterlimit:10;}
+	.st320{clip-path:url(#SVGID_85_);}
+	.st321{clip-path:url(#SVGID_87_);fill:url(#SVGID_88_);}
+	.st322{clip-path:url(#SVGID_90_);fill:url(#SVGID_91_);}
+	.st323{opacity:0.9996;}
+	.st324{clip-path:url(#SVGID_98_);fill:url(#SVGID_99_);}
+	.st325{clip-path:url(#SVGID_102_);fill:url(#SVGID_103_);}
+	.st326{opacity:0.49;}
+	.st327{fill:none;stroke:#FFFFFF;stroke-width:0.4;stroke-miterlimit:10;}
+	.st328{clip-path:url(#SVGID_105_);}
+	.st329{clip-path:url(#SVGID_107_);}
+	.st330{clip-path:url(#SVGID_105_);fill:#2D2D49;}
+	.st331{clip-path:url(#SVGID_109_);}
+	.st332{clip-path:url(#SVGID_113_);fill:url(#SVGID_114_);}
+	.st333{clip-path:url(#SVGID_113_);fill:url(#SVGID_115_);}
+	.st334{clip-path:url(#SVGID_117_);}
+	.st335{clip-path:url(#SVGID_119_);}
+	.st336{clip-path:url(#SVGID_121_);fill:none;}
+	.st337{clip-path:url(#SVGID_121_);}
+	.st338{clip-path:url(#SVGID_121_);fill:#1E1E1E;}
+	.st339{clip-path:url(#SVGID_121_);fill:none;stroke:#E41B51;stroke-width:0.4;stroke-miterlimit:10;}
+	.st340{clip-path:url(#SVGID_131_);fill:url(#SVGID_132_);}
+	.st341{fill:url(#SVGID_139_);stroke:url(#SVGID_140_);stroke-width:0.1;stroke-miterlimit:10;}
+	.st342{fill:url(#SVGID_147_);stroke:url(#SVGID_148_);stroke-width:0.1;stroke-miterlimit:10;}
+	.st343{fill:url(#SVGID_152_);stroke:url(#SVGID_153_);stroke-width:0.1;stroke-miterlimit:10;}
+	.st344{fill:url(#SVGID_157_);stroke:url(#SVGID_158_);stroke-width:0.1;stroke-miterlimit:10;}
+	.st345{clip-path:url(#SVGID_163_);}
+	.st346{clip-path:url(#SVGID_167_);}
+	.st347{clip-path:url(#SVGID_171_);fill:#141313;}
+	.st348{clip-path:url(#SVGID_171_);}
+	.st349{clip-path:url(#SVGID_173_);}
+	.st350{clip-path:url(#SVGID_177_);}
+	.st351{clip-path:url(#SVGID_181_);}
+	.st352{clip-path:url(#SVGID_185_);}
+	.st353{clip-path:url(#SVGID_189_);}
+	.st354{clip-path:url(#SVGID_193_);}
+	.st355{clip-path:url(#SVGID_197_);}
+	.st356{clip-path:url(#SVGID_201_);}
+	.st357{clip-path:url(#SVGID_205_);}
+	.st358{clip-path:url(#SVGID_209_);}
+	.st359{clip-path:url(#SVGID_213_);}
+	.st360{clip-path:url(#SVGID_217_);}
+	.st361{clip-path:url(#SVGID_221_);}
+	.st362{clip-path:url(#SVGID_171_);fill:url(#SVGID_224_);}
+	.st363{clip-path:url(#SVGID_226_);}
+	.st364{clip-path:url(#SVGID_228_);}
+	.st365{clip-path:url(#SVGID_232_);}
+	.st366{clip-path:url(#SVGID_236_);}
+	.st367{clip-path:url(#SVGID_240_);}
+	.st368{clip-path:url(#SVGID_244_);}
+	.st369{clip-path:url(#SVGID_248_);}
+	.st370{clip-path:url(#SVGID_226_);fill:none;}
+	.st371{fill:none;stroke:#E2D3CC;stroke-width:0.2;stroke-miterlimit:10;}
+	.st372{clip-path:url(#SVGID_256_);}
+	.st373{fill:#444343;}
+	.st374{clip-path:url(#SVGID_258_);}
+	.st375{fill:url(#SVGID_259_);}
+	.st376{fill:url(#SVGID_260_);}
+	.st377{fill:url(#SVGID_261_);}
+	.st378{fill:url(#SVGID_262_);}
+	.st379{fill:url(#SVGID_263_);}
+	.st380{fill:url(#SVGID_264_);}
+	.st381{fill:url(#SVGID_265_);}
+	.st382{fill:url(#SVGID_266_);}
+	.st383{fill:url(#SVGID_267_);}
+	.st384{fill:url(#SVGID_268_);}
+	.st385{fill:url(#SVGID_269_);}
+	.st386{fill:url(#SVGID_270_);}
+	.st387{clip-path:url(#SVGID_272_);}
+	.st388{fill:url(#SVGID_277_);}
+	.st389{fill:none;stroke:#E0CBBE;stroke-width:0.5;stroke-miterlimit:10;}
+	.st390{fill:none;stroke:#E0CBBE;stroke-width:0.2;stroke-miterlimit:10;}
+	.st391{fill:#E0CBBE;}
+	.st392{fill:none;stroke:#FB4A50;stroke-width:0.2;stroke-miterlimit:10;}
+	.st393{fill:url(#SVGID_286_);}
+</style>
+<g>
+	<defs>
+		<rect id="SVGID_66_" x="-0.03" width="192" height="100.5"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_66_"  style="overflow:visible;"/>
+	</clipPath>
+	<rect x="-0.68" y="-3.13" style="clip-path:url(#SVGID_2_);fill:#191919;" width="193.45" height="106.76"/>
+	<g class="st4">
+		<defs>
+			
+				<rect id="SVGID_68_" x="42.63" y="-46.51" transform="matrix(4.488061e-11 -1 1 4.488061e-11 45.7554 146.2554)" width="106.76" height="193.52"/>
+		</defs>
+		<clipPath id="SVGID_4_">
+			<use xlink:href="#SVGID_68_"  style="overflow:visible;"/>
+		</clipPath>
+		<g class="st6">
+			<defs>
+				
+					<rect id="SVGID_70_" x="-0.76" y="-3.13" transform="matrix(-1 -4.488821e-11 4.488821e-11 -1 187.9729 99.926)" width="189.48" height="106.18"/>
+			</defs>
+			<clipPath id="SVGID_6_">
+				<use xlink:href="#SVGID_70_"  style="overflow:visible;"/>
+			</clipPath>
+			<g class="st14">
+				<defs>
+					
+						<rect id="SVGID_72_" x="33.97" y="-4.38" transform="matrix(-1 -4.286628e-11 4.286628e-11 -1 222.7169 100.4509)" width="154.78" height="109.2"/>
+				</defs>
+				<clipPath id="SVGID_8_">
+					<use xlink:href="#SVGID_72_"  style="overflow:visible;"/>
+				</clipPath>
+				<g class="st15">
+					<defs>
+						<polygon id="SVGID_74_" points="33.25,106.24 167.42,106.24 167.42,-17.81 -1.42,-17.81 						"/>
+					</defs>
+					<clipPath id="SVGID_10_">
+						<use xlink:href="#SVGID_74_"  style="overflow:visible;"/>
+					</clipPath>
+				</g>
+			</g>
+		</g>
+		<g class="st6">
+			<linearGradient id="SVGID_12_" gradientUnits="userSpaceOnUse" x1="124.8496" y1="62.0576" x2="178.4498" y2="31.3734">
+				<stop  offset="0.0303" style="stop-color:#000016"/>
+				<stop  offset="0.2177" style="stop-color:#00000D;stop-opacity:0.8068"/>
+				<stop  offset="0.5625" style="stop-color:#000003;stop-opacity:0.4512"/>
+				<stop  offset="1" style="stop-color:#000000;stop-opacity:0"/>
+			</linearGradient>
+			
+				<radialGradient id="SVGID_14_" cx="8631.832" cy="-2306.0557" r="52.7252" gradientTransform="matrix(0 0.9559 -0.9594 0 -2067.073 -8201.1709)" gradientUnits="userSpaceOnUse">
+				<stop  offset="0.0979" style="stop-color:#E40033"/>
+				<stop  offset="0.351" style="stop-color:#E40E42;stop-opacity:0.7195"/>
+				<stop  offset="0.663" style="stop-color:#E4184D;stop-opacity:0.3736"/>
+				<stop  offset="1" style="stop-color:#E41B51;stop-opacity:0"/>
+			</radialGradient>
+			<polygon style="fill:url(#SVGID_12_);stroke:url(#SVGID_14_);stroke-width:0.1;stroke-miterlimit:10;" points="192.77,-3.13 
+				192.77,103.63 156.77,100.5 132.29,58.83 98.18,-3.13 			"/>
+		</g>
+		<g class="st6">
+			<linearGradient id="SVGID_16_" gradientUnits="userSpaceOnUse" x1="44.214" y1="45.9716" x2="9.4092" y2="63.5943">
+				<stop  offset="0.0303" style="stop-color:#000016"/>
+				<stop  offset="0.2177" style="stop-color:#00000D;stop-opacity:0.8068"/>
+				<stop  offset="0.5625" style="stop-color:#000003;stop-opacity:0.4512"/>
+				<stop  offset="1" style="stop-color:#000000;stop-opacity:0"/>
+			</linearGradient>
+			
+				<radialGradient id="SVGID_17_" cx="969.7628" cy="1310.439" r="49.7268" gradientTransform="matrix(0 -0.9559 0.9594 0 -1221.5117 977.2714)" gradientUnits="userSpaceOnUse">
+				<stop  offset="0.0979" style="stop-color:#E40033"/>
+				<stop  offset="0.351" style="stop-color:#E40E42;stop-opacity:0.7195"/>
+				<stop  offset="0.663" style="stop-color:#E4184D;stop-opacity:0.3736"/>
+				<stop  offset="1" style="stop-color:#E41B51;stop-opacity:0"/>
+			</radialGradient>
+			<polygon style="fill:url(#SVGID_16_);stroke:url(#SVGID_17_);stroke-width:0.1;stroke-miterlimit:10;" points="-5.12,103.63 
+				-5.12,-3.13 17.47,0 41.22,41.67 76.65,103.63 			"/>
+		</g>
+		<g class="st6">
+			<polygon class="st1" points="136.04,73.98 131.69,130.95 41.01,130.92 44.76,126.11 			"/>
+		</g>
+		<g class="st6">
+			<g>
+				<polygon class="st0" points="92.24,130.94 174.19,130.94 81.42,-31.15 -0.33,-31.16 				"/>
+				<g>
+					<defs>
+						<polygon id="SVGID_80_" points="92.24,130.94 174.19,130.94 81.42,-31.15 -0.33,-31.16 						"/>
+					</defs>
+					<clipPath id="SVGID_18_">
+						<use xlink:href="#SVGID_80_"  style="overflow:visible;"/>
+					</clipPath>
+					
+						<radialGradient id="SVGID_20_" cx="2512.979" cy="64.9284" r="196.6373" gradientTransform="matrix(0.3942 -0.253 0.5034 0.8322 -870.55 661.5795)" gradientUnits="userSpaceOnUse">
+						<stop  offset="0" style="stop-color:#F9305B"/>
+						<stop  offset="0.1432" style="stop-color:#F9305B;stop-opacity:0.8568"/>
+						<stop  offset="1" style="stop-color:#F9305B;stop-opacity:0"/>
+					</radialGradient>
+					<path style="clip-path:url(#SVGID_18_);fill:url(#SVGID_20_);" d="M222.99,23.61c56.26,93.02,80.25,193.53,36.19,221.8
+						S133.8,221.2,77.53,128.18S11.38-63.18,55.44-91.45S166.73-69.41,222.99,23.61z"/>
+					
+						<radialGradient id="SVGID_21_" cx="2844.3638" cy="-1907.562" r="223.81" gradientTransform="matrix(0.39 -0.2542 0.7061 1.1605 269.5119 2957.9978)" gradientUnits="userSpaceOnUse">
+						<stop  offset="0" style="stop-color:#F9305B"/>
+						<stop  offset="0.1432" style="stop-color:#F9305B;stop-opacity:0.8568"/>
+						<stop  offset="1" style="stop-color:#F9305B;stop-opacity:0"/>
+					</radialGradient>
+					<path style="clip-path:url(#SVGID_18_);fill:url(#SVGID_21_);" d="M108.92-46.91c89.83,147.65,140.6,299.63,90.98,331.97
+						S37.22,223.94-52.61,76.29s-122.42-293.56-72.8-325.9S19.08-194.55,108.92-46.91z"/>
+				</g>
+			</g>
+		</g>
+		<g class="st6">
+			<polyline class="st319" points="79.68,81.29 78.96,82.07 76.53,79.41 74.09,82.07 71.65,79.41 70.33,80.74 -0.68,80.74 			"/>
+			<polyline class="st319" points="90.36,80.32 88.71,82.07 86.27,79.41 83.84,82.07 81.4,79.41 79.68,81.29 			"/>
+		</g>
+		<g class="st6">
+			<polyline class="st319" points="213.89,81.29 213.18,82.07 210.74,79.41 208.31,82.07 205.87,79.41 204.55,80.74 133.53,80.74 
+							"/>
+		</g>
+	</g>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_84_" x="242" y="-150.5" width="192" height="100.5"/>
+	</defs>
+	<clipPath id="SVGID_22_">
+		<use xlink:href="#SVGID_84_"  style="overflow:visible;"/>
+	</clipPath>
+	<g style="clip-path:url(#SVGID_22_);">
+		<g>
+			<defs>
+				<polygon id="SVGID_89_" points="314.99,-153.55 270.17,-47.6 241.36,-47.6 241.36,-153.55 				"/>
+			</defs>
+			<clipPath id="SVGID_23_">
+				<use xlink:href="#SVGID_89_"  style="overflow:visible;"/>
+			</clipPath>
+			
+				<radialGradient id="SVGID_25_" cx="-8828.0508" cy="-1388.384" r="85.3055" gradientTransform="matrix(-0.504 -0.1542 1.5487 -4.0151 -2007.3662 -7033.5913)" gradientUnits="userSpaceOnUse">
+				<stop  offset="0" style="stop-color:#F9305B"/>
+				<stop  offset="0.1309" style="stop-color:#F9305B;stop-opacity:0.8691"/>
+				<stop  offset="1" style="stop-color:#F9305B;stop-opacity:0"/>
+			</radialGradient>
+			<path style="clip-path:url(#SVGID_23_);fill:url(#SVGID_25_);" d="M241.52-94.89c71.77-186.07,150.24-348.79,173.6-341.64
+				c76.62,23.44-14.65,160.56-87.67,349.86C254.89,101.47,144.39,233.99,155.21,237.3C131.86,230.16,169.75,91.18,241.52-94.89z"/>
+		</g>
+		<g>
+			<defs>
+				<polygon id="SVGID_100_" points="270.17,-47.6 314.99,-153.55 413.82,-153.55 369,-47.6 				"/>
+			</defs>
+			
+				<radialGradient id="SVGID_27_" cx="-4010.4084" cy="160.0625" r="63.1097" gradientTransform="matrix(-1 0 0 -1 -3668.4133 59.4866)" gradientUnits="userSpaceOnUse">
+				<stop  offset="0" style="stop-color:#1D1D1B"/>
+				<stop  offset="0.1309" style="stop-color:#1D1D1B;stop-opacity:0.8691"/>
+				<stop  offset="1" style="stop-color:#1D1D1B;stop-opacity:0"/>
+			</radialGradient>
+			<use xlink:href="#SVGID_100_"  style="overflow:visible;fill:url(#SVGID_27_);"/>
+			<clipPath id="SVGID_29_">
+				<use xlink:href="#SVGID_100_"  style="overflow:visible;"/>
+			</clipPath>
+			
+				<radialGradient id="SVGID_31_" cx="1028.0627" cy="-1870.835" r="67.3633" gradientTransform="matrix(0.9262 0.3197 -1.5709 4.0065 -3614.1377 7056.5273)" gradientUnits="userSpaceOnUse">
+				<stop  offset="0.1303" style="stop-color:#1D1D1B"/>
+				<stop  offset="1" style="stop-color:#1D1D1B;stop-opacity:0"/>
+			</radialGradient>
+			<path style="clip-path:url(#SVGID_29_);fill:url(#SVGID_31_);" d="M343.29-102.42c-59.51,151.77-134.02,280.71-169.11,268.6
+				C87.75,136.35,158.23,22.9,218.4-130.55c60.54-154.4,216.2-237.37,171.27-252.88C424.76-371.32,402.8-254.19,343.29-102.42z"/>
+		</g>
+	</g>
+</g>
+</svg>
